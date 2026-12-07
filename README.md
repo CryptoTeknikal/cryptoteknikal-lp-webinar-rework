@@ -97,7 +97,7 @@ above the prices rather than as that row.
 
 | | |
 |---|---|
-| Date | Rabu, 25 November 2026, 19.30 - 22.30 WIB |
+| Date | Selasa, 29 Desember 2026, 19.30 - 22.30 WIB |
 | Where | Live via Zoom |
 | Seats | 100 |
 | Webinar | Rp79.000 |
@@ -126,24 +126,21 @@ CustomGPT come free with it.
 
 ### Checkout links
 
-Both ticket buttons point at one Scalev checkout, the page the old LP used:
+Both ticket buttons point at the site's own checkout on lp.cryptoteknikal.id
+(built in cryptoteknikal-lms, `landing-webinar/`), Scalev being no longer used:
 
 ```
-https://webinar.cryptoteknikal.id/checkoutwebinarct
+https://lp.cryptoteknikal.id/checkout
 ```
 
-It carries both offers as one *Pilih Paket* radio, each a Scalev bundle:
-*Webinar Crypto Teknikal* at Rp79.000, and *Webinar Crypto Teknikal + 2 E-Book +
-CustomGPT* at Rp128.000 - the webinar and both e-book products in one order, so
-the buyer gets the Zoom access and the two PDFs together. The second carries
-the extras' own line as its bundle description, the way the right-hand box here
-does; the list above the radio is what both have in common, which is why
-neither the e-books nor the CustomGPT are in it. The checkout's poster is the
-same redrawn one as this page's.
+It carries both offers as one *Pilih Paket* choice: *Webinar Crypto Teknikal* at
+Rp79.000, and *Webinar Crypto Teknikal + 2 E-Book + CustomGPT* at Rp128.000. The
+second ticket's button adds `#webinar-ebook`, which picks that ticket there. The
+checkout's poster is the same redrawn one as this page's.
 
-So does every other CTA on the page - each *Daftar Webinar Sekarang* and the
-sticky bar at the foot of the screen on mobile - straight to the cart, where
-both tickets are the *Pilih Paket* choice.
+So does every other CTA on the page - each *Daftar Webinar Sekarang*, the poster
+and the sticky bar at the foot of the screen on mobile - straight to the
+checkout, where both tickets are the *Pilih Paket* choice.
 
 ## Customising
 
@@ -193,7 +190,7 @@ stays centred. The poster is shown no wider than 460px, which is as far as a
 
 **The date goes stale, and it lives in four places.** When the webinar moves:
 
-1. `python3 tools/poster-date.py "Rabu, 25 November 2026"` - redraws the poster
+1. `python3 tools/poster-date.py "Selasa, 29 Desember 2026"` - redraws the poster
    from the untouched source and inlines it into `index.html` (needs Pillow;
    Poppins Bold is fetched once into `tools/.cache/`).
 2. The `.webinfo` lines under the poster, and the poster's `alt`.

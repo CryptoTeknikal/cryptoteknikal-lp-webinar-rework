@@ -80,7 +80,7 @@ def main():
     poster(sys.argv[1]).save(buf, 'WEBP', quality=88, method=6)
     uri = 'data:image/webp;base64,' + base64.b64encode(buf.getvalue()).decode()
     html = PAGE.read_text()
-    html, n = re.subn(r'(<figure class="webposter[^"]*">\s*<img src=")[^"]+', lambda m: m.group(1) + uri, html)
+    html, n = re.subn(r'(<figure class="webposter[^"]*">\s*(?:<a [^>]*>\s*)?<img src=")[^"]+', lambda m: m.group(1) + uri, html)
     if n != 1:
         sys.exit('index.html: expected one <figure class="webposter"> with an <img>, found %d' % n)
     PAGE.write_text(html)
