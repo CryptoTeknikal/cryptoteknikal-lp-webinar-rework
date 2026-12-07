@@ -101,7 +101,7 @@ above the prices rather than as that row.
 | Where | Live via Zoom |
 | Seats | 100 |
 | Webinar | Rp79.000 |
-| Webinar + 2 e-book + CustomGPT | Rp128.000 |
+| Webinar + 2 E-Book + CustomGPT | Rp128.000 |
 | Stated value | Rp8.000.000 |
 
 The first three are the webinar's own logistics, and the page states them
