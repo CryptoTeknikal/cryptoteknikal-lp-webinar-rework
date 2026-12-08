@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Webinar Crypto Teknikal Academy - Kuasai Rahasia Trading Crypto Dari 0 Hingga Konsisten Profit Dua Digit Per Bulan Di Kondisi Market Apapun</title>
-<meta name="description" content="Webinar live 3 jam bareng mentor Crypto Teknikal Academy: enam materi trading dari nol, dua bonus senilai Rp8.000.000, dan kuota cuma 100 peserta. Selasa, 29 Desember 2026, 19.30 - 22.30 WIB via Zoom.">
+<meta name="description" content="Webinar live 3 jam bareng mentor Crypto Teknikal Academy: tujuh materi trading dari nol, termasuk screening coin pakai AI, dua bonus senilai Rp8.000.000, dan kuota cuma 100 peserta. Selasa, 29 Desember 2026, 19.30 - 22.30 WIB via Zoom.">
 <meta property="og:title" content="Webinar Crypto Teknikal Academy">
-<meta property="og:description" content="Tiga jam live bareng mentor: enam materi trading dari nol, dua bonus, kuota 100 peserta. Mulai Rp79.000.">
+<meta property="og:description" content="Tiga jam live bareng mentor: tujuh materi trading dari nol, termasuk screening coin pakai AI, dua bonus, kuota 100 peserta. Mulai Rp79.000.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#08060d">
 <meta name="color-scheme" content="dark">
@@ -392,6 +392,22 @@ nav.scrolled{border-bottom:1px solid var(--line);box-shadow:0 6px 24px rgba(0,0,
 .mcard h3{font-size:1.08rem;margin-bottom:8px;letter-spacing:-.015em}
 .mcard p{font-size:.94rem;color:var(--mut)}
 .mworth{margin-top:clamp(26px,3vw,34px);text-align:center}
+.mcard.mfeat{grid-column:1/-1;grid-row:auto;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);grid-template-rows:1fr auto auto auto 1fr;
+  column-gap:34px;padding:0;border-color:rgba(255,0,255,.42);box-shadow:var(--shadow-sm),0 0 40px rgba(255,0,255,.12)}
+.mfeat .mfig{grid-column:1;grid-row:1/-1;margin:0;border-radius:calc(var(--r) - 1px) 0 0 calc(var(--r) - 1px)}
+.mfeat .mfig::after{inset:0 0 0 auto;width:26%;height:auto;background:linear-gradient(to left,var(--card) 4%,rgba(19,13,28,.42) 54%,rgba(19,13,28,0))}
+.mfeat .mtag{grid-column:2;grid-row:2;justify-self:start}
+.mfeat h3{grid-column:2;grid-row:3;font-size:clamp(1.2rem,1.9vw,1.45rem);padding-right:30px}
+.mfeat p{grid-column:2;grid-row:4;padding-right:30px;font-size:1rem}
+.mtag .new{margin-left:8px;padding:2px 8px;border-radius:99px;color:#fff;background:var(--grad);letter-spacing:.1em}
+@media(max-width:760px){
+  .mcard.mfeat{display:block;padding:24px 22px 26px}
+  .mfeat .mfig{margin:-24px -22px 18px;border-radius:calc(var(--r) - 1px) calc(var(--r) - 1px) 0 0}
+  .mfeat .mfig::after{inset:auto 0 0;width:auto;height:28%;background:linear-gradient(to top,var(--card) 4%,rgba(19,13,28,.42) 54%,rgba(19,13,28,0))}
+  .mfeat h3,.mfeat p{padding-right:0}
+  .mfeat h3{font-size:1.08rem}
+  .mfeat p{font-size:.94rem}
+}
 
 /* ===== PERSONAS =====
    Six titles of uneven length, so the cells are subgrids of .pgrid the way the
@@ -772,7 +788,6 @@ footer{background:#050308;border-top:1px solid var(--line);color:var(--ink2);pad
    column's full width - justify-self keeps it the size of its own text. It is
    too long to fit a phone at its own size, and wrapped it becomes two lines
    inside one pill, so below ~450px it takes its size from the viewport. */
-.herocopy .eyebrow{justify-self:start;margin-bottom:16px;white-space:nowrap;font-size:min(.74rem,2.8vw)}
 
 /* The hero's offer: the first ask, right under the promise and its lead, so a
    reader who is sold by the headline can buy without scrolling. It sets the
@@ -792,9 +807,29 @@ footer{background:#050308;border-top:1px solid var(--line);color:var(--ink2);pad
 .hodate{display:flex;white-space:nowrap;align-items:center;justify-content:center;margin-top:12px;font-size:.86rem;font-weight:500;color:var(--ink2)}
 .hodate svg{width:16px;height:16px;flex:none;margin-right:7px;color:var(--brand2)}
 .hodate .hosep{white-space:pre}
+.prehead{display:inline-flex;align-items:flex-start;gap:8px;max-width:560px;margin-bottom:16px;padding:8px 14px 8px 11px;border-radius:14px;
+  font-size:clamp(.86rem,1.2vw,.95rem);font-weight:600;line-height:1.35;color:var(--brand2);background:rgba(255,0,255,.10);border:1px solid rgba(255,0,255,.28);text-wrap:balance}
+.prehead svg{width:18px;height:18px;flex:none;margin-top:-.5px}
+.herocopy .prehead{justify-self:start}
+.heromentors{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:560px;margin-top:22px}
+.hm{display:flex;align-items:center;gap:11px;padding:10px 12px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.hm img{width:46px;height:46px;flex:none;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px var(--bg),0 0 0 3.5px rgba(255,0,255,.55),0 0 16px rgba(255,0,255,.3)}
+.hm b{display:block;font-size:.88rem;font-weight:600;line-height:1.25;color:var(--ink)}
+.hm span{display:block;margin-top:2px;font-size:.76rem;line-height:1.35;color:var(--brand2)}
+.hoproof{display:flex;align-items:center;justify-content:center;gap:7px;margin-top:12px;font-size:.86rem;color:var(--ink2);text-align:center}
+.hoproof b{font-weight:600;color:var(--ink)}
+.hoproof svg{width:17px;height:17px;flex:none;color:var(--brand2)}
+.heroffer .hodate{margin-top:8px}
 @media(max-width:900px){
   .hero .lead{margin-bottom:0}
   .heroffer{justify-self:stretch;width:100%;margin:24px 0 40px}
+}
+@media(max-width:900px){
+  .heromentors{margin-top:20px}
+}
+@media(max-width:520px){
+  .heromentors{grid-template-columns:1fr;gap:8px}
+  .hoproof{font-size:.8rem}
 }
 @media(max-width:400px){
   .heroffer{padding:20px 16px 14px}
@@ -907,9 +942,13 @@ footer{background:#050308;border-top:1px solid var(--line);color:var(--ink2);pad
 <section class="hero" id="top">
   <div class="wrap herogrid">
     <div class="herocopy">
-      <span class="eyebrow hot">Perhatian: buat lo yang capek rugi mulu</span>
+      <p class="prehead"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/></svg><span>Buat lo yang mau upgrade skill trading pake AI sebelum bull market</span></p>
       <h1>Kuasai <span class="hl">Rahasia Trading Crypto</span> Dari 0 Hingga <span class="hl nb">Konsisten Profit Dua&nbsp;Digit</span> Per Bulan Di Kondisi Market&nbsp;Apapun</h1>
-      <p class="lead">Telah membantu 1000+ member cuan konsisten tiap bulannya.</p>
+      <p class="lead">Trading lebih profitable dan hemat waktu berjam-jam.</p>
+      <div class="heromentors">
+        <div class="hm"><img src="data:image/webp;base64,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" width="256" height="256" alt="Foto Alexander Brian"><div><b>Alexander Brian</b><span>Champions @ 2024 Bybit World Series of Trader (WSOT)</span></div></div>
+        <div class="hm"><img src="data:image/webp;base64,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" width="256" height="256" alt="Foto Farhan Ahmad Primaditya"><div><b>Farhan Ahmad Primaditya</b><span>1st Winner @ 2025 Bybit SEA Trading Competition</span></div></div>
+      </div>
       <!-- the date lives here too: change it with the poster's -->
       <div class="heroffer">
         <span class="hocoret">Total value <s>Rp8.000.000</s></span>
@@ -920,6 +959,7 @@ footer{background:#050308;border-top:1px solid var(--line);color:var(--ink2);pad
         <a class="btn primary" href="https://lp.cryptoteknikal.id/checkout">Daftar Webinar Sekarang
           <svg aria-hidden="true"><use href="#arrowmark"/></svg>
         </a>
+        <p class="hoproof"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 20v-1.5a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4V20"/><circle cx="9.5" cy="7.5" r="3.5"/><path d="M21 20v-1.5a4 4 0 0 0-3-3.87M16 4.13a4 4 0 0 1 0 7.75"/></svg><span>Telah membantu <b>1000+ member</b> cuan konsisten tiap bulannya</span></p>
         <div class="hodate"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16.5" rx="2.5"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg><span>Selasa, 29 Desember 2026</span><span class="hosep"> - </span><span class="holive">Live via Zoom</span></div>
       </div>
     </div>
@@ -1383,6 +1423,31 @@ footer{background:#050308;border-top:1px solid var(--line);color:var(--ink2);pad
     </g>
   </symbol>
 
+  <symbol id="mfigai" viewBox="0 0 640 358"><use href="#mscene"/>
+    <rect x="52" y="44" width="196" height="270" rx="16" fill="#0b0518" fill-opacity=".78" stroke="#ff00ff" stroke-opacity=".3" stroke-width="1.6"/>
+    <g opacity=".5">
+      <g fill="#7ee7ff" fill-opacity=".55"><circle cx="78" cy="70" r="8"/><circle cx="78" cy="100" r="8"/><circle cx="78" cy="130" r="8"/><circle cx="78" cy="160" r="8"/><circle cx="78" cy="190" r="8"/><circle cx="78" cy="220" r="8"/><circle cx="78" cy="250" r="8"/><circle cx="78" cy="280" r="8"/></g>
+      <g fill="#b6abc6" fill-opacity=".5"><rect x="94" y="65" width="62" height="10" rx="5"/><rect x="94" y="95" width="48" height="10" rx="5"/><rect x="94" y="125" width="70" height="10" rx="5"/><rect x="94" y="155" width="54" height="10" rx="5"/><rect x="94" y="185" width="64" height="10" rx="5"/><rect x="94" y="215" width="44" height="10" rx="5"/><rect x="94" y="245" width="58" height="10" rx="5"/><rect x="94" y="275" width="50" height="10" rx="5"/></g>
+      <g fill="#ff5cff" fill-opacity=".45"><rect x="190" y="65" width="38" height="10" rx="5"/><rect x="198" y="95" width="30" height="10" rx="5"/><rect x="186" y="125" width="42" height="10" rx="5"/><rect x="202" y="155" width="26" height="10" rx="5"/><rect x="192" y="185" width="36" height="10" rx="5"/><rect x="200" y="215" width="28" height="10" rx="5"/><rect x="188" y="245" width="40" height="10" rx="5"/><rect x="196" y="275" width="32" height="10" rx="5"/></g>
+    </g>
+    <g fill="none" stroke="#ff4dff" stroke-width="2" stroke-linecap="round" opacity=".55">
+      <path d="M248 74C292 74 276 168 300 176M248 132C284 132 280 170 300 178M248 222C284 222 280 186 300 182M248 284C292 284 276 190 300 184"/>
+    </g>
+    <rect x="300" y="146" width="72" height="66" rx="18" fill="#1d0526" stroke="#ff00ff" stroke-width="2.4" filter="url(#mglow)"/>
+    <text x="336" y="191" text-anchor="middle" font-size="30" font-weight="600" fill="#fff" letter-spacing="1">AI</text>
+    <g fill="none" stroke="#ff4dff" stroke-width="2.6" stroke-linecap="round" filter="url(#mglow)">
+      <path d="M372 168C392 168 388 122 408 122M372 179h36M372 190C392 190 388 236 408 236"/>
+    </g>
+    <g>
+      <rect x="408" y="100" width="180" height="44" rx="12" fill="#1d0526" stroke="#ff00ff" stroke-opacity=".85" stroke-width="1.8"/>
+      <rect x="408" y="157" width="180" height="44" rx="12" fill="#1d0526" stroke="#ff00ff" stroke-opacity=".85" stroke-width="1.8"/>
+      <rect x="408" y="214" width="180" height="44" rx="12" fill="#1d0526" stroke="#ff00ff" stroke-opacity=".85" stroke-width="1.8"/>
+      <g fill="#7ee7ff"><circle cx="432" cy="122" r="9"/><circle cx="432" cy="179" r="9"/><circle cx="432" cy="236" r="9"/></g>
+      <g fill="#f5eff9" fill-opacity=".85"><rect x="450" y="117" width="50" height="10" rx="5"/><rect x="450" y="174" width="42" height="10" rx="5"/><rect x="450" y="231" width="56" height="10" rx="5"/></g>
+      <g fill="none" stroke="#ff5cff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M520 130l12-8 10 5 16-14 12 4"/><path d="M520 187l12-6 10 4 16-12 12 2"/><path d="M520 244l12-9 10 6 16-12 12 3"/></g>
+    </g>
+  </symbol>
+
   <!-- 01 trend and timeframe: the line the whole chart is really making -->
   <symbol id="mfig1" viewBox="0 0 640 358"><use href="#mscene"/><use href="#mcndl"/>
     <g fill="none" stroke="#ff4dff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#mglow)">
@@ -1495,45 +1560,52 @@ footer{background:#050308;border-top:1px solid var(--line);color:var(--ink2);pad
     </div>
 
     <div class="mgrid reveal">
+      <article class="mcard mfeat">
+        <div class="mfig"><svg class="mart" viewBox="0 0 640 358" aria-hidden="true"><use href="#mfigai"/></svg>
+          <div class="mic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4.5h18l-7 8.2v5.8l-4 2v-7.8z"/></svg></div></div>
+        <span class="mtag">Materi 01<span class="new">Baru</span></span>
+        <h3>Screening Coin Pakai AI</h3>
+        <p>AI bantu nyaring coin yang layak dianalisa, jadi lo tinggal fokus analisa coin yang udah terkurasi, bukan buang waktu bongkar chart satu per satu.</p>
+      </article>
       <article class="mcard">
         <div class="mfig"><svg class="mart" viewBox="0 0 640 358" aria-hidden="true"><use href="#mfig1"/></svg>
           <div class="mic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2.5"/><path d="M7 15l3-3.5 3 2.5 4-5"/></svg></div></div>
-        <span class="mtag">Materi 01</span>
+        <span class="mtag">Materi 02</span>
         <h3>Dasar Analisa Teknikal Yang Wajib Dikuasai</h3>
         <p>Baca arah market dulu sebelum mikirin entry, dan tahu timeframe mana yang lo pakai buat ngambil keputusan.</p>
       </article>
       <article class="mcard">
         <div class="mfig"><svg class="mart" viewBox="0 0 640 358" aria-hidden="true"><use href="#mfig2"/></svg>
           <div class="mic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5h18M3 17.5h18"/><path d="M12 15.5V9M12 9l-3 3M12 9l3 3"/></svg></div></div>
-        <span class="mtag">Materi 02</span>
+        <span class="mtag">Materi 03</span>
         <h3>Menguasai Support dan Resistance Beserta Trennya</h3>
         <p>Nandain area yang sering nahan dan mantulin harga, biar lo masuk di level yang masuk akal, bukan di tengah jalan.</p>
       </article>
       <article class="mcard">
         <div class="mfig"><svg class="mart" viewBox="0 0 640 358" aria-hidden="true"><use href="#mfig3"/></svg>
           <div class="mic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3.5v3M7 16v4.5M17 3v4M17 15.5v5.5"/><rect x="4" y="6.5" width="6" height="9.5" rx="1.5"/><rect x="14" y="7" width="6" height="8.5" rx="1.5"/></svg></div></div>
-        <span class="mtag">Materi 03</span>
+        <span class="mtag">Materi 04</span>
         <h3>Membaca Pola Grafik dengan Akurasi Tinggi</h3>
         <p>Ngenalin pola yang berulang di chart, dan apa yang biasanya kejadian setelah pola itu kelar kebentuk.</p>
       </article>
       <article class="mcard">
         <div class="mfig"><svg class="mart" viewBox="0 0 640 358" aria-hidden="true"><use href="#mfig4"/></svg>
           <div class="mic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3.34 19a10 10 0 1 1 17.32 0"/><path d="M12 14l4-4"/></svg></div></div>
-        <span class="mtag">Materi 04</span>
+        <span class="mtag">Materi 05</span>
         <h3>Rahasia Indikator Trading untuk Prediksi Lebih Akurat</h3>
         <p>Pakai indikator seperlunya buat konfirmasi, bukan buat ngeramein chart sampai lo sendiri bingung.</p>
       </article>
       <article class="mcard">
         <div class="mfig"><svg class="mart" viewBox="0 0 640 358" aria-hidden="true"><use href="#mfig8"/></svg>
           <div class="mic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div></div>
-        <span class="mtag">Materi 05</span>
+        <span class="mtag">Materi 06</span>
         <h3>Strategi Manajemen Risiko yang Efektif</h3>
         <p>Ngatur risiko tiap posisi supaya profit lo maksimal dan akun lo tetap hidup waktu analisa meleset.</p>
       </article>
       <article class="mcard">
         <div class="mfig"><svg class="mart" viewBox="0 0 640 358" aria-hidden="true"><use href="#mfig5"/></svg>
           <div class="mic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg></div></div>
-        <span class="mtag">Materi 06</span>
+        <span class="mtag">Materi 07</span>
         <h3>Studi Kasus Langsung dan Latihan Praktik</h3>
         <p>Bedah chart yang lagi jalan bareng mentor, terus lo langsung latihan analisa sendiri di sesi yang sama.</p>
       </article>
@@ -1545,6 +1617,24 @@ footer{background:#050308;border-top:1px solid var(--line);color:var(--ink2);pad
       <a class="btn primary" href="https://lp.cryptoteknikal.id/checkout">Daftar Webinar Sekarang
         <svg aria-hidden="true"><use href="#arrowmark"/></svg>
       </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== COCOK BUAT SIAPA ===== -->
+<section class="band">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="eyebrow">Pastikan cocok buat lo</span>
+      <h2>Siapa yang cocok ikut <span class="hl">webinar ini?</span></h2>
+    </div>
+    <div class="pgrid reveal">
+      <div class="pcell"><div class="pemoji">💼</div><h3>Karyawan yang pengen nambah penghasilan</h3><p>Capek ngandelin gaji doang? Ini bantu lo mulai cuan dari crypto sambil tetap kerja.</p></div>
+      <div class="pcell"><div class="pemoji">🎧</div><h3>Freelancer yang pengen income stabil</h3><p>Bosen pemasukan naik turun? Pelajari strategi cuan konsisten dari chart.</p></div>
+      <div class="pcell"><div class="pemoji">📉</div><h3>Pemula yang sering nyangkut dan FOMO</h3><p>Lo bakal paham cara entry dan exit yang bener biar gak jadi korban market lagi.</p></div>
+      <div class="pcell"><div class="pemoji">🚀</div><h3>Anak muda yang mau belajar skill cuan dua digit per bulan</h3><p>Daripada scroll medsos doang, mending belajar skill yang bisa jadi mesin uang.</p></div>
+      <div class="pcell"><div class="pemoji">🛑</div><h3>Korban sinyal gratisan dan pompom coin</h3><p>Ini bantu lo stop jadi follower dan mulai ngerti analisa lo sendiri.</p></div>
+      <div class="pcell"><div class="pemoji">⏱️</div><h3>Orang sibuk dengan waktu luang terbatas</h3><p>AI bantu screening coin, jadi waktu lo yang sedikit cukup buat analisa coin yang udah terkurasi.</p></div>
     </div>
   </div>
 </section>
@@ -1646,12 +1736,13 @@ footer{background:#050308;border-top:1px solid var(--line);color:var(--ink2);pad
     <div class="benefitbox paketbox reveal">
       <div class="bbhead">Isi paket Webinar</div>
       <ul>
-        <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span><b>Materi 1</b> - Dasar Analisa Teknikal Yang Wajib Dikuasai</span></li>
-        <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span><b>Materi 2</b> - Menguasai Support dan Resistance Beserta Trennya</span></li>
-        <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span><b>Materi 3</b> - Membaca Pola Grafik dengan Akurasi Tinggi</span></li>
-        <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span><b>Materi 4</b> - Rahasia Indikator Trading untuk Prediksi Lebih Akurat</span></li>
-        <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span><b>Materi 5</b> - Strategi Manajemen Risiko yang Efektif</span></li>
-        <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span><b>Materi 6</b> - Studi Kasus Langsung dan Latihan Praktik</span></li>
+        <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span><b>Materi 1</b> - Screening Coin Pakai AI</span></li>
+        <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span><b>Materi 2</b> - Dasar Analisa Teknikal Yang Wajib Dikuasai</span></li>
+        <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span><b>Materi 3</b> - Menguasai Support dan Resistance Beserta Trennya</span></li>
+        <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span><b>Materi 4</b> - Membaca Pola Grafik dengan Akurasi Tinggi</span></li>
+        <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span><b>Materi 5</b> - Rahasia Indikator Trading untuk Prediksi Lebih Akurat</span></li>
+        <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span><b>Materi 6</b> - Strategi Manajemen Risiko yang Efektif</span></li>
+        <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span><b>Materi 7</b> - Studi Kasus Langsung dan Latihan Praktik</span></li>
         <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span><b>Bonus</b> - Market Alphas <span class="nw">- senilai Rp2.000.000</span></span></li>
         <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span><b>Bonus</b> - Grup Komunitas Crypto <span class="nw">- senilai Rp1.000.000</span></span></li>
       </ul>
