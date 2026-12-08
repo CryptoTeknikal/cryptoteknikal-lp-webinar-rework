@@ -15,7 +15,7 @@ because this page is built out of that one.
 - **Copy** is split. Where the two pages say the same thing - the hero promise,
   the mentors, the bonuses, the Buffett line - the membership page's newer
   wording is used, because that is the copy that was rewritten. Where the
-  webinar page says something only a webinar page can - the six materi, the
+  webinar page says something only a webinar page can - the seven materi, the
   bonus values, the two ticket prices - its own words are kept.
   The reader's problem and why the academy are the webinar page's too: the
   five rows under the film (*Lo lagi ngerasa gini gak sih?*) and the four
@@ -49,10 +49,13 @@ Same server as the membership repo - see that README for the details.
 ## Section order
 
 1. Sticky nav (brand lockup only, no link menu)
-2. Hero - the webinar's own headline, with the membership page's testimonial
+2. Hero - a pre-headline (*Buat lo yang mau upgrade skill trading pake AI
+   sebelum bull market*), the webinar's own headline, the sub-headline (*Trading
+   lebih profitable dan hemat waktu berjam-jam*), **the two mentors and their
+   track record**, with the membership page's testimonial
    deck beside it (six member screenshots, crossfading), and **an offer card
-   under its lead**: the seat, Rp79.000, against the struck
-   Rp8.000.000 the set is worth, the kuota, and the page's first ask, so a
+   under them**, *Telah membantu 1000+ member* under its button: the seat,
+   Rp79.000, against the struck Rp8.000.000 the set is worth, the kuota, and the page's first ask, so a
    reader the headline sold can buy without scrolling
 3. **Testimoni member** - a member's video and a CTA under it, the only ask
    between the hero and the proof wall.
@@ -67,25 +70,28 @@ Same server as the membership repo - see that README for the details.
    besarnya* eyebrow - the logo sting, then four reasons in the same zigzag
    rows as the problem list
 7. *Pendidik dan Analis Crypto Teknikal Academy* - the two mentors
-8. **6 materi** + what the set is worth (Rp5.000.000), and a CTA under it
-9. ***Cuan 2 Digit Dari Trading Crypto Itu Realistis!*** - a second member's
-   film (Billy, a student), under a *Sudah kebayang?* eyebrow, and a CTA
-   under it
-10. **2 bonuses**, each with the shots that prove it, then *Isi paket
-    Webinar* - the six materi and the two bonuses in one list - and the total
+8. **7 materi** + what the set is worth (Rp5.000.000), and a CTA under it.
+   Materi 01, *Screening Coin Pakai AI*, is the webinar's AI topic and runs
+   the full width above the other six
+9. *Siapa yang cocok ikut webinar ini?* - the membership page's six personas,
+   the last one turned to the AI screening
+10. ***Cuan 2 Digit Dari Trading Crypto Itu Realistis!*** - a second member's
+    film (Billy, a student), under a *Sudah kebayang?* eyebrow, and a CTA
+    under it
+11. **2 bonuses**, each with the shots that prove it, then *Isi paket
+    Webinar* - the seven materi and the two bonuses in one list - and the total
     value Rp8.000.000 it adds up to, right under it
-11. **Pricing** - an *Investasi* eyebrow, the Scalev page's webinar poster with
+12. **Pricing** - an *Investasi* eyebrow, the Scalev page's webinar poster with
     the date, time and kuota in words under it, then the two offers stacked one
     under the other: *Webinar*, then *Webinar + 2 E-Book + CustomGPT* with
     *Isi paket Webinar + 2 E-Book + CustomGPT* under its button - only what that
     ticket adds, since the list both share is above the total
-12. Warren Buffett quote - a ruled band, the portrait standing on the bottom
+13. Warren Buffett quote - a ruled band, the portrait standing on the bottom
     rule, a last CTA under it
-13. Footer (brand lockup + blurb, Social Media, Contact, legal disclaimer)
+14. Footer (brand lockup + blurb, Social Media, Contact, legal disclaimer)
 
 Bold is where this page departs from the membership one. What the membership
-page carries and this one does not - the brand marquee, before/after, *cocok
-buat siapa*, the nine modules, four of the seven bonuses, the FAQ - is absent
+page carries and this one does not - the brand marquee, before/after, the nine modules, four of the seven bonuses, the FAQ - is absent
 because the webinar page does not have those sections; the markup and the CSS
 for them are still in the membership repo if any are wanted back. The Scalev
 page's date row and its *Lo pasti pernah ngerasa* list are gone the other way
@@ -109,7 +115,7 @@ once, above the prices: in the poster and in the lines under it. See
 [The poster and the date](#the-poster-and-the-date) for everywhere the date
 lives.
 
-The value adds up from the six materi (Rp5.000.000) and the two bonuses
+The value adds up from the seven materi (Rp5.000.000) and the two bonuses
 (Rp2.000.000 + Rp1.000.000), which is what the Rp79.000 seat gets. Change any
 one of those numbers and the total in the `.totalbox`, the
 `<meta name="description">` and the *Isi paket Webinar* list have to move with it - they
@@ -161,12 +167,15 @@ What is new here, and only here:
 | The box under the second ticket: its three blocks (two e-books, the CustomGPT) | `.benefitbox.pro`, `.bbextra` |
 | The two offers stacked, the second's box under it | `.pricewrap`, `.pricewrap .plan + .plan`, `.plan .pflag` |
 | The webinar poster and the lines under it | `.webposter`, `.webinfo` |
-| The hero's red eyebrow | `.eyebrow.hot` on `.herocopy` |
-| The hero's offer card: struck value, price, tags, button, date | `.heroffer`, `.hotags`, `.hodate` |
+| The hero's pre-headline | `.prehead` |
+| The mentors in the hero | `.heromentors`, `.hm` |
+| The wide AI materi card | `.mcard.mfeat`, `.mtag .new` |
+| The hero's offer card: struck value, price, tags, button, 1000+ line, date | `.heroffer`, `.hotags`, `.hoproof`, `.hodate` |
 
-The six materi reuse the membership page's module stills - `#mfig1` to `#mfig5`
-and `#mfig8` - and the four unused ones are dropped from the sprite. Adding a
-seventh materi means bringing its `<symbol>` back from the membership repo.
+Six materi reuse the membership page's module stills - `#mfig1` to `#mfig5`
+and `#mfig8` - and the four unused ones are dropped from the sprite. The AI
+one, `#mfigai`, is drawn here: a list of coins narrowed by an AI chip to three.
+Adding another materi means bringing its `<symbol>` back from the membership repo.
 
 ### The second film
 
