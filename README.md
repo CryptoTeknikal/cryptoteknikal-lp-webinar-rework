@@ -49,11 +49,14 @@ Same server as the membership repo - see that README for the details.
 ## Section order
 
 1. Sticky nav (brand lockup only, no link menu)
-2. Hero - a pre-headline (*Buat lo yang mau upgrade skill trading pake AI
-   sebelum bull market*), the webinar's own headline, the sub-headline (*Trading
-   lebih profitable dan hemat waktu berjam-jam*), **the two mentors and their
-   track record**, with the membership page's testimonial
-   deck beside it (six member screenshots, crossfading), and **an offer card
+2. Hero - **the two mentors first**: one photo of both in Crypto Teknikal
+   shirts (`tools/mentors-duo.png` is the source, AI-made from their portraits), in
+   front of the six member screenshots drifting past behind them, their names
+   and track record on two cards over its foot; on a phone it opens the page,
+   above the copy, beside it on a wide screen. Then a pre-headline (*Buat lo
+   yang mau upgrade skill trading pake AI sebelum bull market*), the webinar's
+   own headline, the sub-headline (*Trading lebih profitable dan hemat waktu
+   berjam-jam*), and **an offer card
    under them**, *Telah membantu 1000+ member* under its button: the seat,
    Rp79.000, against the struck Rp8.000.000 the set is worth, the kuota, and
    the page's first ask, so a reader the headline sold can buy without
@@ -172,7 +175,7 @@ What is new here, and only here:
 | The two offers stacked, the second's box under it | `.pricewrap`, `.pricewrap .plan + .plan`, `.plan .pflag` |
 | The webinar poster and the lines under it | `.webposter`, `.webinfo` |
 | The hero's pre-headline | `.prehead` |
-| The mentors in the hero | `.heromentors`, `.hm` |
+| The mentors in the hero: the photo, the screenshots behind it, the name cards | `.herostage`, `.hsduo`, `.hsback`, `.hstrack`, `.heromentors`, `.hm` |
 | The hero's four numbers | `.herostats` |
 | Cara lama vs cara baru | `.vsgrid`, `.vscard.old`, `.vscard.new`, `.vschips`, `.vssteps` |
 | The wide AI materi card | `.mcard.mfeat`, `.mtag .new` |
