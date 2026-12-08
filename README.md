@@ -55,8 +55,10 @@ Same server as the membership repo - see that README for the details.
    track record**, with the membership page's testimonial
    deck beside it (six member screenshots, crossfading), and **an offer card
    under them**, *Telah membantu 1000+ member* under its button: the seat,
-   Rp79.000, against the struck Rp8.000.000 the set is worth, the kuota, and the page's first ask, so a
-   reader the headline sold can buy without scrolling
+   Rp79.000, against the struck Rp8.000.000 the set is worth, the kuota, and
+   the page's first ask, so a reader the headline sold can buy without
+   scrolling; then four numbers
+   (1000+ member, 2 mentor juara, 7 materi, 3 jam live)
 3. **Testimoni member** - a member's video and a CTA under it, the only ask
    between the hero and the proof wall.
 4. ***Lo lagi ngerasa gini gak sih?*** - five problems, one to a row, each
@@ -64,31 +66,33 @@ Same server as the membership repo - see that README for the details.
    ngerasain hal di atas...* and a *Crypto Teknikal Academy Siap Bantu Lo!* pill. The
    pill is a label, not a button, so the ask under the film stays the only one
    there.
-5. Proof - *Nih... temen lo yang udah cuan 2 digit*, then a moving wall of
+5. **Cara lama vs cara baru** - screening coins by hand against AI
+   screening first, then the trader's own analysis; entry stays the trader's call
+6. Proof - *Nih... temen lo yang udah cuan 2 digit*, then a moving wall of
    member screenshots, two columns against each other
-6. ***Kenapa Crypto Teknikal bisa bantu lo cuan 2 digit*** under a *Pertanyaan
+7. ***Kenapa Crypto Teknikal bisa bantu lo cuan 2 digit*** under a *Pertanyaan
    besarnya* eyebrow - the logo sting, then four reasons in the same zigzag
    rows as the problem list
-7. *Pendidik dan Analis Crypto Teknikal Academy* - the two mentors
-8. **7 materi** + what the set is worth (Rp5.000.000), and a CTA under it.
+8. *Pendidik dan Analis Crypto Teknikal Academy* - the two mentors
+9. **7 materi** + what the set is worth (Rp5.000.000), and a CTA under it.
    Materi 01, *Screening Coin Pakai AI*, is the webinar's AI topic and runs
    the full width above the other six
-9. *Siapa yang cocok ikut webinar ini?* - the membership page's six personas,
-   the last one turned to the AI screening
-10. ***Cuan 2 Digit Dari Trading Crypto Itu Realistis!*** - a second member's
+10. *Siapa yang cocok ikut webinar ini?* - the membership page's six personas,
+    the last one turned to the AI screening
+11. ***Cuan 2 Digit Dari Trading Crypto Itu Realistis!*** - a second member's
     film (Billy, a student), under a *Sudah kebayang?* eyebrow, and a CTA
     under it
-11. **2 bonuses**, each with the shots that prove it, then *Isi paket
+12. **2 bonuses**, each with the shots that prove it, then *Isi paket
     Webinar* - the seven materi and the two bonuses in one list - and the total
     value Rp8.000.000 it adds up to, right under it
-12. **Pricing** - an *Investasi* eyebrow, the Scalev page's webinar poster with
+13. **Pricing** - an *Investasi* eyebrow, the Scalev page's webinar poster with
     the date, time and kuota in words under it, then the two offers stacked one
     under the other: *Webinar*, then *Webinar + 2 E-Book + CustomGPT* with
     *Isi paket Webinar + 2 E-Book + CustomGPT* under its button - only what that
     ticket adds, since the list both share is above the total
-13. Warren Buffett quote - a ruled band, the portrait standing on the bottom
+14. Warren Buffett quote - a ruled band, the portrait standing on the bottom
     rule, a last CTA under it
-14. Footer (brand lockup + blurb, Social Media, Contact, legal disclaimer)
+15. Footer (brand lockup + blurb, Social Media, Contact, legal disclaimer)
 
 Bold is where this page departs from the membership one. What the membership
 page carries and this one does not - the brand marquee, before/after, the nine modules, four of the seven bonuses, the FAQ - is absent
@@ -169,6 +173,8 @@ What is new here, and only here:
 | The webinar poster and the lines under it | `.webposter`, `.webinfo` |
 | The hero's pre-headline | `.prehead` |
 | The mentors in the hero | `.heromentors`, `.hm` |
+| The hero's four numbers | `.herostats` |
+| Cara lama vs cara baru | `.vsgrid`, `.vscard.old`, `.vscard.new`, `.vschips`, `.vssteps` |
 | The wide AI materi card | `.mcard.mfeat`, `.mtag .new` |
 | The hero's offer card: struck value, price, tags, button, 1000+ line, date | `.heroffer`, `.hotags`, `.hoproof`, `.hodate` |
 

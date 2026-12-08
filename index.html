@@ -391,6 +391,32 @@ nav.scrolled{border-bottom:1px solid var(--line);box-shadow:0 6px 24px rgba(0,0,
 .mtag{display:inline-block;font-size:.66rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--brand2);margin-bottom:9px}
 .mcard h3{font-size:1.08rem;margin-bottom:8px;letter-spacing:-.015em}
 .mcard p{font-size:.94rem;color:var(--mut)}
+.vsgrid{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:960px;margin:0 auto}
+.vscard{position:relative;padding:26px 24px 24px;border-radius:var(--r);background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow-sm)}
+.vscard.new{border-color:rgba(255,0,255,.5);background:linear-gradient(165deg,rgba(255,0,255,.09),var(--card) 55%);box-shadow:var(--shadow-sm),0 0 40px rgba(255,0,255,.13)}
+.vstag{display:inline-block;margin-bottom:10px;padding:4px 11px;border-radius:99px;font-size:.68rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+.old .vstag{color:var(--red);background:rgba(255,95,82,.11);border:1px solid rgba(255,95,82,.3)}
+.new .vstag{color:#fff;background:var(--grad)}
+.vscard h3{font-size:1.15rem;margin-bottom:16px}
+.vschips{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.vschips li{padding:7px 12px;border-radius:10px;font-size:.86rem;color:var(--ink2);background:var(--soft2);border:1px solid var(--line2)}
+.vsflow{display:flex;align-items:center;gap:8px;margin:16px 0 0;font-size:.9rem;font-weight:600;color:var(--red)}
+.vsdown{width:20px;height:20px;flex:none}
+.vsnote{display:flex;gap:9px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:.92rem;color:var(--mut)}
+.vsnote svg{width:18px;height:18px;flex:none;margin-top:2px;color:var(--brand2)}
+.vssteps{list-style:none;counter-reset:vs;display:grid;gap:10px}
+.vssteps li{position:relative;counter-increment:vs;display:grid;grid-template-columns:30px 1fr;column-gap:12px;align-items:center;padding:10px 12px;border-radius:12px;background:var(--soft2);border:1px solid var(--line2)}
+.vssteps li::before{content:counter(vs);grid-row:1/3;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.82rem;font-weight:700;color:var(--brand2);border:1.5px solid rgba(255,0,255,.45)}
+.vssteps li + li::after{content:"";position:absolute;left:26px;top:-11px;width:2px;height:10px;background:rgba(255,0,255,.5)}
+.vssteps b{font-size:.95rem;font-weight:600;line-height:1.3}
+.vssteps span{font-size:.82rem;line-height:1.35;color:var(--mut)}
+.vssteps li.ai{border-color:rgba(255,0,255,.6);box-shadow:0 0 22px rgba(255,0,255,.18)}
+.vssteps li.ai::before{color:#fff;background:var(--grad);border-color:transparent}
+.vssteps li.you b{color:var(--brand2)}
+@media(max-width:760px){
+  .vsgrid{grid-template-columns:1fr;gap:16px}
+  .vscard{padding:22px 18px 20px}
+}
 .mworth{margin-top:clamp(26px,3vw,34px);text-align:center}
 .mcard.mfeat{grid-column:1/-1;grid-row:auto;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);grid-template-rows:1fr auto auto auto 1fr;
   column-gap:34px;padding:0;border-color:rgba(255,0,255,.42);box-shadow:var(--shadow-sm),0 0 40px rgba(255,0,255,.12)}
@@ -827,8 +853,19 @@ footer{background:#050308;border-top:1px solid var(--line);color:var(--ink2);pad
 @media(max-width:900px){
   .heromentors{margin-top:20px}
 }
+.herostats{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:560px;margin-top:18px}
+.herostats li{padding:12px 10px;border-radius:14px;background:var(--card);border:1px solid var(--line);text-align:center}
+.herostats b{display:block;font-size:1.35rem;font-weight:600;line-height:1.15;letter-spacing:-.02em;background:var(--grad-text);-webkit-background-clip:text;background-clip:text;color:transparent}
+.herostats span{display:block;margin-top:4px;font-size:.74rem;line-height:1.3;color:var(--mut)}
+@media(max-width:900px){
+  .herostats{margin:-16px 0 40px}
+}
 @media(max-width:520px){
   .heromentors{grid-template-columns:1fr;gap:8px}
+  .herostats{grid-template-columns:1fr 1fr;gap:8px}
+  .herostats li{padding:12px 10px 13px}
+  .herostats b{font-size:1.5rem}
+  .herostats span{font-size:.78rem}
   .hoproof{font-size:.8rem}
 }
 @media(max-width:400px){
@@ -962,6 +999,12 @@ footer{background:#050308;border-top:1px solid var(--line);color:var(--ink2);pad
         <p class="hoproof"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 20v-1.5a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4V20"/><circle cx="9.5" cy="7.5" r="3.5"/><path d="M21 20v-1.5a4 4 0 0 0-3-3.87M16 4.13a4 4 0 0 1 0 7.75"/></svg><span>Telah membantu <b>1000+ member</b> cuan konsisten tiap bulannya</span></p>
         <div class="hodate"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16.5" rx="2.5"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg><span>Selasa, 29 Desember 2026</span><span class="hosep"> - </span><span class="holive">Live via Zoom</span></div>
       </div>
+      <ul class="herostats">
+        <li><b>1000+</b><span>member dibantu cuan konsisten</span></li>
+        <li><b>2</b><span>mentor juara kompetisi trading Bybit</span></li>
+        <li><b>7</b><span>materi, termasuk screening coin pakai AI</span></li>
+        <li><b>3 jam</b><span>live bareng mentor via Zoom</span></li>
+      </ul>
     </div>
 
     <div class="mock">
@@ -1237,6 +1280,39 @@ footer{background:#050308;border-top:1px solid var(--line);color:var(--ink2);pad
     <div class="painend reveal">
       <p>Kalo lo ngerasain hal di atas, lo berada di tempat yang tepat.</p>
       <span class="painsiap"><span>Crypto Teknikal Academy</span> <span>Siap Bantu Lo!</span></span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CARA LAMA VS CARA BARU ===== -->
+<section class="band soft">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="eyebrow">Bedanya pakai AI</span>
+      <h2>Cara lama vs <span class="hl">cara baru</span> nyari coin</h2>
+      <p class="lead">Waktu trader paling banyak habis buat nyari coin, bukan buat analisa.</p>
+    </div>
+    <div class="vsgrid reveal">
+      <article class="vscard old">
+        <span class="vstag">Cara lama</span>
+        <h3>Lo screening sendiri, satu per satu</h3>
+        <ul class="vschips">
+          <li>Buka chart satu per satu</li><li>Cek tren</li><li>Cek volume</li><li>Cari level</li><li>Pantau berita</li><li>Bandingin coin</li>
+        </ul>
+        <div class="vsflow"><svg class="vsdown" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg><span>Semua lo kerjain manual</span></div>
+        <p class="vsnote">Waktu habis buat nyari. Pas ketemu coin yang bagus, momentumnya udah lewat.</p>
+      </article>
+      <article class="vscard new">
+        <span class="vstag">Cara baru</span>
+        <h3>AI nyaring dulu, lo fokus analisa</h3>
+        <ol class="vssteps">
+          <li><b>Ratusan coin</b><span>di exchange</span></li>
+          <li class="ai"><b>AI screening</b><span>nyaring coin yang layak dianalisa</span></li>
+          <li><b>Shortlist terkurasi</b><span>coin yang lolos saringan</span></li>
+          <li class="you"><b>Lo analisa dan eksekusi</b><span>pakai materi dari webinar</span></li>
+        </ol>
+        <p class="vsnote"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Keputusan entry tetap di tangan lo. AI cuma bantu nyaring.</span></p>
+      </article>
     </div>
   </div>
 </section>
