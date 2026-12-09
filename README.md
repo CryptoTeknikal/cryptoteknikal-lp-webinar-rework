@@ -50,8 +50,9 @@ Same server as the membership repo - see that README for the details.
 
 1. Sticky nav (brand lockup only, no link menu)
 2. Hero - a pre-headline (*Buat lo yang mau upgrade skill trading pake AI
-   sebelum bull market*) and **the two mentors**: one photo of both in Crypto
-   Teknikal shirts (`tools/mentors-duo.png` is the source, AI-made from their
+   sebelum bull market*) and **the two mentors**: one photo of both in black
+   shirts with a small CT mark on the left chest, no words
+   (`tools/mentors-duo.png` is the source, AI-made from their
    real photos so both look like themselves), in front of the six member
    screenshots drifting past behind them, their names and track record on two
    cards over its foot; on a phone the pre-headline opens the page and the
