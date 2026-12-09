@@ -49,12 +49,14 @@ Same server as the membership repo - see that README for the details.
 ## Section order
 
 1. Sticky nav (brand lockup only, no link menu)
-2. Hero - **the two mentors first**: one photo of both in Crypto Teknikal
-   shirts (`tools/mentors-duo.png` is the source, AI-made from their portraits), in
-   front of the six member screenshots drifting past behind them, their names
-   and track record on two cards over its foot; on a phone it opens the page,
-   above the copy, beside it on a wide screen. Then a pre-headline (*Buat lo
-   yang mau upgrade skill trading pake AI sebelum bull market*), the webinar's
+2. Hero - a pre-headline (*Buat lo yang mau upgrade skill trading pake AI
+   sebelum bull market*) and **the two mentors**: one photo of both in Crypto
+   Teknikal shirts (`tools/mentors-duo.png` is the source, AI-made from their
+   real photos so both look like themselves), in front of the six member
+   screenshots drifting past behind them, their names and track record on two
+   cards over its foot; on a phone the pre-headline opens the page and the
+   photo comes right under it, above the copy; on a wide screen the photo
+   stands beside the copy and the pre-headline tops the copy. Then the webinar's
    own headline, the sub-headline (*Trading lebih profitable dan hemat waktu
    berjam-jam*), and **an offer card
    under them**, *Telah membantu 1000+ member* under its button: the seat,
