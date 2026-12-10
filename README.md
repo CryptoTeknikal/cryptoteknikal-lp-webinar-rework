@@ -50,14 +50,17 @@ Same server as the membership repo - see that README for the details.
 
 1. Sticky nav (brand lockup only, no link menu)
 2. Hero - a pre-headline (*Buat lo yang mau upgrade skill trading pake AI
-   sebelum bull market*) and **the two mentors**: one photo of both in black
-   shirts with a small CT mark on the left chest, no words
-   (`tools/mentors-duo.png` is the source, AI-made from their
-   real photos so both look like themselves), in front of the six member
-   screenshots drifting past behind them, their names and track record on two
-   cards over its foot; on a phone the pre-headline opens the page and the
-   photo comes right under it, above the copy; on a wide screen the photo
-   stands beside the copy and the pre-headline tops the copy. Then the webinar's
+   sebelum bull market*) and **the two mentors**: their real photos side by
+   side, backgrounds kept (`tools/mentor-brian.jpg` is cut from Brian's
+   Indonesia Blockchain Week 2026 poster with its orange lines cleaned off,
+   `tools/mentor-farhan.jpg` from Farhan's own photo), each with two members'
+   profit cards over its foot, taken from real member screenshots (pair, side,
+   leverage, profit, date; NEAR and COAI from Brian's calls, the two BTC shorts
+   from Farhan's), in front of the six member screenshots drifting past behind
+   them; then a *Mentor* card each with the name and the win, and one line
+   saying the profits are members' trades. On a phone the pre-headline opens the
+   page and the photos come right under it, above the copy; on a wide screen the photos
+stand beside the copy and the pre-headline tops the copy. Then the webinar's
    own headline, the sub-headline (*Trading lebih profitable dan hemat waktu
    berjam-jam*), and **an offer card
    under them**, *Telah membantu 1000+ member* under its button: the seat,
@@ -178,7 +181,7 @@ What is new here, and only here:
 | The two offers stacked, the second's box under it | `.pricewrap`, `.pricewrap .plan + .plan`, `.plan .pflag` |
 | The webinar poster and the lines under it | `.webposter`, `.webinfo` |
 | The hero's pre-headline | `.prehead` |
-| The mentors in the hero: the photo, the screenshots behind it, the name cards | `.herostage`, `.hsduo`, `.hsback`, `.hstrack`, `.heromentors`, `.hm` |
+| The mentors in the hero: the photos, the profit cards, the screenshots behind them, the name cards, the line under them | `.herostage`, `.hspics`, `.hsp`, `.pnl`, `.hsback`, `.hstrack`, `.heromentors`, `.hm`, `.hscap` |
 | The hero's four numbers | `.herostats` |
 | Cara lama vs cara baru | `.vsgrid`, `.vscard.old`, `.vscard.new`, `.vschips`, `.vssteps` |
 | The wide AI materi card | `.mcard.mfeat`, `.mtag .new` |
